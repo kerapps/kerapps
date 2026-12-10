@@ -17,13 +17,13 @@ Senior Engineering Manager at **HYPR** · France · Full remote · French & Engl
 
 ## 👋 About me
 
-I'm an engineer who moves across stacks as each product needs it. Today I lead a cross-functional team of 15 at HYPR, the identity assurance company, where we built **AgentPass**: a product that gives companies full control over their AI agents, across every LLM provider. I made an **AI-native way of building software** my team's default, and I still code and review every day.
+I'm an engineer who moves across stacks as each product needs it. Today I lead a cross-functional team of 15 at HYPR, the identity assurance company, where we built **[AgentPass](https://www.globenewswire.com/news-release/2026/11/18/3405704/0/en/hypr-launches-agentpass-to-assign-every-ai-agent-to-an-accountable-human.html)**, launched in November 2026: it gives companies full control over their AI agents across LLM providers, and ties every agent to an accountable human. I made an **AI-native way of building software** my team's default, and I still code and review every day.
 
 I like owning problems end to end, and I keep building outside work, mostly for people I know. **kerApps** is where those projects live.
 
 ## 💡 What I bring
 
-- **Products that work at scale.** ~3M downloads at a 99.84% crash-free rate. 1.4M+ downloads rated 4.2★ by 43K+ reviewers. A tier-0 authentication platform that serves millions of users and runs to four nines.
+- **Products that work at scale.** ~3M downloads at a 99.84% crash-free rate. 1.4M+ downloads rated 4.2★ by 43K+ reviewers. A tier-0 authentication platform, trusted by 2 of the 4 largest US banks, that serves tens of millions of users and runs to four nines.
 - **Teams that hold together.** I hire end to end, mentor juniors, set clear standards for testing, CI and code review, and lead tier-0 incidents when they happen.
 - **Faster delivery with AI, quality held.** Coding agents, Claude Code skills and subagents, shared context and AI-assisted end-to-end tests, used every day on a product where a bug locks people out.
 - **End-to-end ownership.** Architecture, build, deployment, monitoring, support, on-call.
@@ -37,6 +37,7 @@ I like owning problems end to end, and I keep building outside work, mostly for 
 | **~3M downloads** | Aaptiv, the #1 audio fitness app, at 99.84% crash-free |
 | **1.4M+ downloads** | tsu, 4.2★ from 43K+ reviews, a network of 5M users |
 | **15 people** | the cross-functional team I lead at HYPR, two product lines |
+| **2 of the 4** | largest US banks trust the HYPR platform my team builds on |
 | **10 → 130+** | Aaptiv's growth, through to its acquisition by Pear Sports |
 | **99.99%** | the availability target of the tier-0 platform I'm on call for |
 
@@ -44,23 +45,33 @@ I like owning problems end to end, and I keep building outside work, mostly for 
 
 ## 🧭 Career
 
-**HYPR** · The Identity Assurance Company — *Principal Engineer → Senior Engineering Manager* · 2022 – now
+**[HYPR](https://www.hypr.com)** · The Identity Assurance Company — *Principal Engineer → Senior Engineering Manager* · 2022 – now
+> Passwordless pioneer since 2014 and FIDO2 certified. Trusted by 2 of the 4 largest US banks, with customers such as Charles Schwab, Rakuten and Norwegian Air. Backed by Silver Lake Waterman.
+
 - Lead 15 people (mobile, server, Windows, macOS, QA, XOps, support, pre- and post-sales) across two product lines: certificate-based authentication and AgentPass.
-- Built **AgentPass**, an AI-native product to control AI agents across LLM providers, on a platform trusted by top-10 financial institutions.
+- Built **[AgentPass](https://www.globenewswire.com/news-release/2026/11/18/3405704/0/en/hypr-launches-agentpass-to-assign-every-ai-agent-to-an-accountable-human.html)** (launched Nov 2026), an AI-native product that controls AI agents across LLM providers. Every agent gets its own identity and a named human supervisor, starts with no access, and has its high-risk actions held for passkey approval. It finds coding agents such as Claude Code, Codex and Cursor on company machines, and works with Okta, Microsoft Entra and Ping Identity.
 - Made an AI-native SDLC the team's standard: agent skills, shared context, coding agents and a full end-to-end test suite.
 - Own the architecture across mobile, backend services and APIs, through deployment, monitoring and support.
 
 **Aaptiv** · acquired by Pear Sports in 2021 — *Staff Software Engineer & Tech Lead* · New York · 2016 – 2022
+> The #1 audio fitness app, called "the Netflix of fitness". Backed by Amazon's Alexa Fund, Disney and Warner Music Group; 200,000 paying members by 2018 and 36M+ classes taken by the acquisition.
+
 - Grew from individual contributor to building, hiring and leading the mobile team.
 - Designed a server-driven UI, offline-first support and a custom audio player; built a lightweight A/B testing framework.
 
 **tsu** · social network — *Senior Software Engineer* · New York · 2014 – 2016
+> The social network that shared 90% of its ad revenue with the people who posted. It reached ~5M users by 2015, big enough that Facebook blocked its links.
+
 - Owned the mobile app from day one: 1.4M+ downloads, 4.2★ from 43K+ reviews.
 
 **MyStudioFactory** · digital agency — *Lead Developer* · Paris · 2013 – 2014
+> A Paris mobile UX and app agency founded in 2007, described as a French market leader in mobile user experience. Majority-acquired by Webhelp in 2016.
+
 - Led banking, real-time stock market and marketing apps for Crédit Agricole, LCL, Bourse Direct, Lacoste, Pernod Ricard, SeLoger and Louis Vuitton.
 
 **Groupe Crédit Mutuel CIC** — *Software Engineer* · Strasbourg · 2010 – 2013
+> In the group's IT arm, which runs the systems and mobile apps of the Crédit Mutuel groups and CIC banks.
+
 - Built the CM-CIC mobile banking app, the NRJ app and regional newspaper apps.
 
 <details>
