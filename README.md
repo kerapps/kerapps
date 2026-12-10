@@ -34,34 +34,34 @@ I like owning problems end to end, and I keep building outside work, mostly for 
 
 <table>
 <tr>
-<td align="center" width="33%">
+<td align="center" valign="top" width="33%">
 <h3>16+</h3>
 <b>years shipping products</b><br>
 <sub>from banking apps to AI agents</sub>
 </td>
-<td align="center" width="33%">
+<td align="center" valign="top" width="33%">
 <h3>~3M</h3>
 <b>app downloads at Aaptiv</b><br>
 <sub>99.84% crash-free</sub>
 </td>
-<td align="center" width="33%">
+<td align="center" valign="top" width="33%">
 <h3>1.4M+</h3>
 <b>app downloads at tsu</b><br>
 <sub>4.2★ from 43K+ reviews</sub>
 </td>
 </tr>
 <tr>
-<td align="center" width="33%">
+<td align="center" valign="top" width="33%">
 <h3>15</h3>
 <b>people in the team I lead</b><br>
 <sub>two product lines at HYPR</sub>
 </td>
-<td align="center" width="33%">
+<td align="center" valign="top" width="33%">
 <h3>2 of 4</h3>
 <b>largest US banks</b><br>
 <sub>trust the HYPR platform</sub>
 </td>
-<td align="center" width="33%">
+<td align="center" valign="top" width="33%">
 <h3>10 → 130+</h3>
 <b>Aaptiv headcount</b><br>
 <sub>through to its acquisition</sub>
