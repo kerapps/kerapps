@@ -24,7 +24,7 @@ I like owning problems end to end, and I keep building outside work, mostly for 
 
 ## 💡 What I bring
 
-- **Products that work at scale.** ~3M downloads at a 99.84% crash-free rate. 1.4M+ downloads rated 4.2★ by 43K+ reviewers. A tier-0 authentication platform, trusted by 2 of the 4 largest US banks, that serves tens of millions of users and runs to four nines.
+- **Products that work at scale.** Consumer apps with millions of downloads and near-perfect crash-free rates, and a tier-0 authentication platform that the largest banks rely on, run to four nines.
 - **Teams that hold together.** I hire end to end, mentor juniors, set clear standards for testing, CI and code review, and lead tier-0 incidents when they happen.
 - **Faster delivery with AI, quality held.** Coding agents, Claude Code skills and subagents, shared context and AI-assisted end-to-end tests, used every day on a product where a bug locks people out.
 - **End-to-end ownership.** Architecture, build, deployment, monitoring, support, on-call.
@@ -32,15 +32,42 @@ I like owning problems end to end, and I keep building outside work, mostly for 
 
 ## 📈 By the numbers
 
-| | |
-|:--|:--|
-| **16+ years** | building software, from banking apps to AI agents |
-| **~3M downloads** | Aaptiv, the #1 audio fitness app, at 99.84% crash-free |
-| **1.4M+ downloads** | tsu, 4.2★ from 43K+ reviews, a network of 5M users |
-| **15 people** | the cross-functional team I lead at HYPR, two product lines |
-| **2 of the 4** | largest US banks trust the HYPR platform my team builds on |
-| **10 → 130+** | Aaptiv's growth, through to its acquisition by Pear Sports |
-| **99.99%** | the availability target of the tier-0 platform I'm on call for |
+<table>
+<tr>
+<td align="center" width="33%">
+<h3>16+</h3>
+<b>years shipping products</b><br>
+<sub>from banking apps to AI agents</sub>
+</td>
+<td align="center" width="33%">
+<h3>~3M</h3>
+<b>app downloads at Aaptiv</b><br>
+<sub>99.84% crash-free</sub>
+</td>
+<td align="center" width="33%">
+<h3>1.4M+</h3>
+<b>app downloads at tsu</b><br>
+<sub>4.2★ from 43K+ reviews</sub>
+</td>
+</tr>
+<tr>
+<td align="center" width="33%">
+<h3>15</h3>
+<b>people in the team I lead</b><br>
+<sub>two product lines at HYPR</sub>
+</td>
+<td align="center" width="33%">
+<h3>2 of 4</h3>
+<b>largest US banks</b><br>
+<sub>trust the HYPR platform</sub>
+</td>
+<td align="center" width="33%">
+<h3>10 → 130+</h3>
+<b>Aaptiv headcount</b><br>
+<sub>through to its acquisition</sub>
+</td>
+</tr>
+</table>
 
 ---
 
