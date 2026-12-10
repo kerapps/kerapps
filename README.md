@@ -10,6 +10,7 @@ Senior Engineering Manager at **HYPR** · France · Full remote · French & Engl
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Max%20Simon-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/max-s-29585710)
 [![teechr](https://img.shields.io/badge/Live-teechr.co-111111?style=for-the-badge)](https://teechr.co)
+[![Resume](https://img.shields.io/badge/Resume-Download%20PDF-E8A24C?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/kerapps/kerapps/raw/main/Max_Simon_Resume.pdf)
 
 </div>
 
@@ -139,6 +140,6 @@ I like owning problems end to end, and I keep building outside work, mostly for 
 <div align="center">
 
 **Open to conversations about engineering leadership, AI-native teams and identity.**
-[Connect on LinkedIn](https://www.linkedin.com/in/max-s-29585710)
+[Connect on LinkedIn](https://www.linkedin.com/in/max-s-29585710) · [Download my resume (PDF)](https://github.com/kerapps/kerapps/raw/main/Max_Simon_Resume.pdf)
 
 </div>
