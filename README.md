@@ -96,16 +96,16 @@ I like owning problems end to end, and I keep building outside work, mostly for 
 | **ProductWatch** | A Claude Code plugin that reads a product's git repos and keeps a plain-language picture of it for people outside engineering: a spec, an API list, a release timeline and release notes, on a local dashboard. | JavaScript · Claude Code plugin |
 | **Autonomous newsletters** | Three daily newsletters with no human in the loop. Each scans its sources, ranks stories with a transparent scoring model (freshness, momentum, under-the-radar, relevance), writes the issue with Claude and publishes a site with RSS. Read them: **[Pépite](https://kerapps.github.io/pepite-live/)** (AI for builders) · **[The Identity Brief](https://kerapps.github.io/identity-live/)** · **[The People Brief](https://kerapps.github.io/peoplebrief-live/)** | Python · Claude · GitHub Pages |
 | **cro** | A conversion, growth and marketing agent for Claude Code: it holds each product's plan to profitability and drafts its posts, outreach and next steps. teechr is its first product. | Claude Code skills & subagents |
-| **kerApps** | A modular SaaS for small local businesses in Brittany. Each feature is an independent "brick": invoicing with Factur-X e-invoicing, contacts, booking, a dashboard and an AI assistant. | Nuxt · Cloudflare Workers, D1, R2, Workers AI |
+| **[kerApps](https://kerapps.com)** · *live* | A modular SaaS for small local businesses in Brittany. Each feature is an independent "brick": invoicing with Factur-X e-invoicing, contacts, booking, a dashboard and an AI assistant. | Nuxt · Cloudflare Workers, D1, R2, Workers AI |
 | **[BuzzKill](https://github.com/kerapps/BuzzKill)** · *open source* | A Chrome extension that translates LinkedIn corporate speak into plain language, and plain text back into corporate tone. No backend: it runs on your own OpenAI or Anthropic key. | JavaScript · Chrome extension |
 
 ### Experiments: data, ML & health
 
 | Project | What it does | Built with |
 |:--|:--|:--|
-| **edge** | Sports analytics: an NFL projection model, checked against a held-out backtest before any product gets built. Its promise is "show your work". | Python |
-| **GM Five** | Training an image model. | ML |
-| **medwatch** | An early-warning system for French drug shortages: watches the national medicines agency every 15 minutes, diffs dosage sections of product documents daily, and alerts. | Python · Playwright · Supabase |
+| **[edge](https://edge.kerapps.com)** · *live* | Sports analytics: an NFL projection model, checked against a held-out backtest before any product gets built. Its promise is "show your work". | Python |
+| **[GM Five](https://gm-five.pages.dev)** · *live* | A basketball management simulation: build a dynasty by drafting, trading and training players across leagues worldwide. | ML · image-model training |
+| **[medwatch](https://medwatch.mfivi.com)** · *live* | An early-warning system for French drug shortages: watches the national medicines agency every 15 minutes, diffs dosage sections of product documents daily, and alerts. | Python · Playwright · Supabase |
 | **Medly CRM** | A CRM for medical representatives, with fast search over 2M+ doctor records. | Node.js · React · PostgreSQL |
 
 ### Built for people I know
